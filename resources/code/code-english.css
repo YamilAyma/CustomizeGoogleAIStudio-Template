@@ -1,0 +1,58 @@
+.hljs {
+    color: #ff9224 !important;
+}
+.hljs-comment,   /* Normal comments // or /* */
+.hljs-quote {     /* Quotes in markup languages */
+    color: #5c6370 !important;
+    font-style: italic !important;
+}
+.hljs-variable,          /* Variables */
+.hljs-template-variable, /* Variables in templates */
+.hljs-attribute,         /* HTML/XML attributes */
+.hljs-attr,              /* Attributes of JS or CSS objects */
+.hljs-tag {              /* HTML/XML tags */
+    color: #d19a66 !important;
+}.hljs-string,     /* Text between quotes "hello" */
+.hljs-symbol,     /* Symbols */
+.hljs-bullet,     /* Lists in Markdown */
+.hljs-addition {  /* Lines added in a diff/git */
+    color: #98c379 !important;
+}
+
+.hljs-number,     /* 12345 */
+.hljs-regexp,     /* Regular expressions /abc/ */
+.hljs-literal,    /* true, false, null */
+.hljs-link {      /* Links in Markdown */
+    color: #d19a66 !important;
+}
+.hljs-keyword,       /* if, else, return, function, class */
+.hljs-selector-tag { /* Tags in CSS selectors (div, body) */
+    color: #c678dd !important;
+}
+.hljs-title,            /* Function or class names when defined */
+.hljs-title.function_,  /* Function calls */
+.hljs-title.class_,     /* Class names */
+.hljs-section {         /* Titles in Markdown (# Title) */
+    color: #61afef !important;
+}
+
+.hljs-type,     /* Data types (int, float, String in Java) */
+.hljs-built_in, /* Native functions (console, window, print) */
+.hljs-params,   /* Parameters inside a function */
+.hljs-meta {    /* Preprocessors, @annotations in Java */
+    color: #e6c07b !important;
+}
+.hljs-selector-id,    /* #my-id in CSS */
+.hljs-selector-class, /* .my-class in CSS */
+.hljs-selector-attr,  /* [type="text"] in CSS */
+.hljs-selector-pseudo { /* :hover, :before in CSS */
+    color: #d19a66 !important;
+}
+.hljs-deletion {  /* Lines deleted in Git/Diff */
+    color: #e06c75 !important;
+}
+.hljs-addition {  /* Lines added in Git/Diff */
+    color: #98c379;
+}
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: bold; }

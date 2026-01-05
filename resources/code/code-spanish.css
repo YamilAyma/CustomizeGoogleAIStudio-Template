@@ -1,0 +1,59 @@
+
+.hljs {
+    color: #ff9224 !important;
+}
+.hljs-comment,   /* Comentarios normales // o /* */
+.hljs-quote {     /* Citas en lenguajes de marcas */
+    color: #5c6370 !important;
+    font-style: italic !important;
+}
+.hljs-variable,          /* Variables */
+.hljs-template-variable, /* Variables en templates */
+.hljs-attribute,         /* Atributos HTML/XML */
+.hljs-attr,              /* Atributos de objetos JS o CSS */
+.hljs-tag {              /* Etiquetas HTML/XML */
+    color: #d19a66 !important;
+}.hljs-string,     /* Texto entre comillas "hola" */
+.hljs-symbol,     /* Símbolos */
+.hljs-bullet,     /* Listas en Markdown */
+.hljs-addition {  /* Líneas añadidas en un diff/git */
+    color: #98c379 !important;
+}
+
+.hljs-number,     /* 12345 */
+.hljs-regexp,     /* Expresiones regulares /abc/ */
+.hljs-literal,    /* true, false, null */
+.hljs-link {      /* Enlaces en Markdown */
+    color: #d19a66 !important;
+}
+.hljs-keyword,       /* if, else, return, function, class */
+.hljs-selector-tag { /* Etiquetas en selectores CSS (div, body) */
+    color: #c678dd !important;
+}
+.hljs-title,            /* Nombres de funciones o clases al definirse */
+.hljs-title.function_,  /* Llamadas a funciones */
+.hljs-title.class_,     /* Nombres de clases */
+.hljs-section {         /* Títulos en Markdown (# Título) */
+    color: #61afef !important;
+}
+
+.hljs-type,     /* Tipos de datos (int, float, String en Java) */
+.hljs-built_in, /* Funciones nativas (console, window, print) */
+.hljs-params,   /* Parámetros dentro de una función */
+.hljs-meta {    /* Preprocesadores, @annotations en Java */
+    color: #e6c07b !important;
+}
+.hljs-selector-id,    /* #mi-id en CSS */
+.hljs-selector-class, /* .mi-clase en CSS */
+.hljs-selector-attr,  /* [type="text"] en CSS */
+.hljs-selector-pseudo { /* :hover, :before en CSS */
+    color: #d19a66 !important;
+}
+.hljs-deletion {  /* Líneas borradas en Git/Diff */
+    color: #e06c75 !important;
+}
+.hljs-addition {  /* Líneas agregadas en Git/Diff */
+    color: #98c379;
+}
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: bold; }
