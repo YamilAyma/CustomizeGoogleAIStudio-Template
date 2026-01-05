@@ -1,0 +1,200 @@
+/* ==UserStyle==
+@name          Google AI Studio Plantilla
+@namespace      https://github.com/YamilAyma
+@version        1.0.0
+@description    CSS plantilla para crear temas y personalizar Google AI Studio (Colores, fuente y tema de código) [Soporta temas Claro/Oscuro] | 2026
+@author         YamilAyma
+==/UserStyle== */
+@-moz-document domain("aistudio.google.com") {
+body {
+    /* Color de fondo de chat*/
+    --color-v3-surface: light-dark(#fff, #191919)!important;
+    --color-v3-overlay-background: light-dark(rgba(252, 252, 252, 0.3), rgba(25, 25, 25, 0.3)) !important;
+    /*Color de fondo para barra de navegación izquierda*/
+    --color-v3-surface-left-nav: light-dark(#fff, #191919) !important;
+    /*Sección de colores que alteran contenedores según la importancia*/
+    --color-v3-surface-container: light-dark(#fff, #1f1f1f) !important; /*Color fondo para boton de  ejecutar, tooltips, bloques de código*/
+    --color-v3-surface-container-high: light-dark(#f8f8f7, #252525) !important; /*chat*/
+    --color-v3-surface-container-highest: light-dark(#e4e4e2, #2a2a2a) !important;
+    /*Fin de sección de colores anterior*/
+    /*Sección de colores que alteran contenedores de botones*/
+    --color-v3-button-container: light-dark(#fff, #323232) !important;
+    --color-v3-button-container-high: light-dark(#f8f8f7, #424242) !important;
+    --color-v3-button-container-highest: light-dark(#e4e4e2, #555) !important;
+    --color-v3-button-container-accent: light-dark(#cbdae9, #393f51) !important;
+    /*Sección de colores que alteran contenedores de botones*/
+    /*Color de texto gris por defecto*/
+    --color-v3-text-disable: light-dark(#c2bebe, #3e3e3e) !important;
+    /*Color hover en texto (iconos, tooltip)*/
+    --color-v3-text-on-button: light-dark(#32302c, #fcfcfc) !important;
+    --color-v3-text-on-button-reverse: light-dark(#fff, #fff) !important;
+
+    /*Color texto en subtitulos o de importancia por defecto*/
+    --color-v3-text: light-dark(#32302c, #d4d4d4) !important;
+    /*Color texto usado en descripciones y parte de botones switch*/
+    --color-v3-text-var: light-dark(#5d5d5f, #8c8c8c) !important;
+    /*Color de iconos y circulo llamativo de badges*/
+    --color-v3-text-link: light-dark(#2483e2, #87a9ff) !important;
+    /*Color de bordes*/
+    --color-v3-outline: light-dark(#e1e1e1, #3e3e3e) !important;
+    --color-v3-outline-var: light-dark(#eeeeec, #2a2a2a) !important;
+    /*Color de bordes*/
+    --color-v3-outline-accent: light-dark(#2483e2, #87a9ff) !important;
+    /*Color para texto de acciones críticas*/
+    --color-v3-error-text: light-dark(#690005, #690005) !important;
+    --color-v3-error-container: light-dark(#ffdad6, #ffdad6) !important;
+    --color-v3-warning-text: light-dark(#2a1700, #2a1700) !important;
+    --color-v3-warning-container: light-dark(#ffddb7, #ffddb7) !important;
+    /*Color para fondo de opciones de un dropdown (desplegable, no confundir con menú flotante)*/
+    --color-v3-hover: light-dark(#eeeeec, #323232) !important;
+
+    /*Color de fondo de codigo en linea markdown(no bloque de codigo)*/
+    --color-v3-inline-code-container: light-dark(#fff, #323232) !important;
+    --color-v3-inline-code-text: var(--color-v3-text-on-button) !important;
+
+    /*Sombras por tamaño de contenedor (se recomienda usar el mismo color en todas para uniformidad según dispositivo)*/
+    --v3-shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    --v3-shadow-sm: 0 1px 3px 0 rgba(10, 13, 18, 0.1), 0 1px 2px -1px rgba(10, 13, 18, 0.1) !important;
+    --v3-shadow-md: 0 4px 6px -1px rgba(10, 13, 18, 0.1), 0 2px 4px -2px rgba(10, 13, 18, 0.06) !important;
+    --v3-shadow-lg: 0 12px 16px -4px rgba(10, 13, 18, 0.08), 0 4px 6px -2px rgba(10, 13, 18, 0.03), 0 2px 2px -1px rgba(10, 13, 18, 0.04) !important;
+
+   
+    /*Color de texto de chat (no codigo, incluye entrada usuario)*/
+    --color-on-surface: light-dark(#1a1c1e, #e2e2e5) !important;
+    /*Color de descripción de tarjetas de pantalla de inicio...*/
+    --color-on-surface-variant: light-dark(#44474e, #a8abb4) !important;
+    /*Color del texto 'Google AI Studio'*/
+    --color-logo-lockup: light-dark(#191919, #fcfcfc) !important;
+    /*Color de texto para el nombre y titulo de barra lateral de configuración de modelo*/
+    --color-run-settings-text: light-dark(#1a1c1e, #c6c6c9) !important;
+    --color-overlay-background: rgba(0, 0, 0, 0.32) !important;
+    /*Color de fondo para loader de tokens */
+    --color-loading-background: light-dark(#f6f7f8, #252525) !important;
+    --color-loading-background-contrast: light-dark(#e4e4e2, #707070) !important; /*hover de loader de tokesn*/
+}
+/*Panel de modelos*/
+ms-right-side-panel {
+    background: light-dark(#fff, #191919);
+}
+
+
+/* PERSONALIZACIÓN DE FUENTE GENERAL */
+/*Evitamos tocar los iconos que Google con 'ms-button-icon-symbol', también código mediante la 
+clase hljs*/
+*:not(.ms-button-icon-symbol):not([class*="icon"]):not([class*="fa"]):not([class*="material"]):not(i):not(pre):not(code):not(kbd):not(samp):not([class*="hljs"])  {
+    font-family: 'Inter', sans-serif !important;
+    -webkit-font-smoothing: antialiased !important; /*mejoras de legibilidad*/
+    -moz-osx-font-smoothing: grayscale !important;
+}
+
+/* Selecciona bloques de código y código en línea | Descomentar para habilitar */
+/*pre, code, kbd, samp {
+    font-family: Consolas, Monaco, 'Andale Mono', monospace !important;
+    font-size: 0.95em !important; 
+}*/
+
+
+/*(Defecto) Google | Usado mediante la funcion light-dark para reducir lineas de codigo */
+/* COMENTAR PARA USAR TEMA PERSONALIZADO O REEMPLACE POR LOS COLORES DE SU ELECCIÓN | VER code.css*/
+/* Base del bloque de código */
+.hljs {
+    color: light-dark(#24292e, #adbac7) !important;
+    background: light-dark(#ffffff, #22272e) !important;
+    font-family: 'Impact', Monaco, 'Andale Mono', monospace !important;
+    
+}
+
+/* Palabras clave, tipos y variables de lenguaje */
+.hljs-doctag,
+.hljs-keyword,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-variable.language_ {
+    color: light-dark(#d73a49, #f47067) !important;
+}
+
+/* Títulos, clases y funciones */
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-title.function_ {
+    color: light-dark(#6f42c1, #dcbdfb) !important;
+}
+
+/* Atributos, números, operadores y variables generales */
+.hljs-attr,
+.hljs-attribute,
+.hljs-literal,
+.hljs-meta,
+.hljs-number,
+.hljs-operator,
+.hljs-variable,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id {
+    color: light-dark(#005cc5, #6cb6ff) !important;
+}
+
+/* Strings y RegEx */
+.hljs-regexp,
+.hljs-string,
+.hljs-meta .hljs-string {
+    color: light-dark(#032f62, #96d0ff) !important;
+}
+
+/* Built-ins y Símbolos */
+.hljs-built_in,
+.hljs-symbol {
+    color: light-dark(#e36209, #f69d50) !important;
+}
+
+/* Comentarios y código plano */
+.hljs-comment,
+.hljs-code,
+.hljs-formula {
+    color: light-dark(#6a737d, #768390) !important;
+}
+
+/* Etiquetas, citas y selectores */
+.hljs-name,
+.hljs-quote,
+.hljs-selector-tag,
+.hljs-selector-pseudo {
+    color: light-dark(#22863a, #8ddb8c) !important;
+}
+
+/* Sustituciones, Énfasis y Negritas */
+.hljs-subst,
+.hljs-emphasis,
+.hljs-strong {
+    color: light-dark(#24292e, #adbac7) !important;
+}
+
+.hljs-section {
+    color: light-dark(#005cc5, #316dca) !important;
+    font-weight: bold;
+}
+
+.hljs-bullet {
+    color: light-dark(#735c0f, #eac55f) !important;
+}
+
+.hljs-emphasis {
+    font-style: italic;
+}
+.hljs-strong {
+    font-weight: bold;
+}
+
+/* Cambios  */
+.hljs-addition {
+    color: light-dark(#22863a, #b4f1b4) !important;
+    background-color: light-dark(#f0fff4, #1b4721) !important;
+}
+
+.hljs-deletion {
+    color: light-dark(#b31d28, #ffd8d3) !important;
+    background-color: light-dark(#ffeef0, #78191b) !important;
+}
